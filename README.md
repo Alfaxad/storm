@@ -230,7 +230,7 @@ Agents can:
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+The original simulation code and documentation by Alfaxad Eyembe are licensed under [MIT + No Claude (MITNC-1.0)](LICENSE). Third-party materials are governed by their respective license terms.
 
 ## Acknowledgements
 
